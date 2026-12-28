@@ -17,6 +17,12 @@ TextureImporter:
   - first:
       213: -293262399642519682
     second: Idle sheet_4
+  - first:
+      213: -6024757907367512372
+    second: Idle sheet_5
+  - first:
+      213: 7148360754213633535
+    second: Idle sheet_6
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -60,7 +66,7 @@ TextureImporter:
   compressionQuality: 50
   spriteMode: 2
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -89,7 +95,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -130,12 +136,12 @@ TextureImporter:
       name: Idle sheet_0
       rect:
         serializedVersion: 2
-        x: 445
-        y: 1294
-        width: 248
-        height: 1321
+        x: 443
+        y: 1309
+        width: 250
+        height: 1305
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -152,12 +158,12 @@ TextureImporter:
       name: Idle sheet_1
       rect:
         serializedVersion: 2
-        x: 1008
-        y: 1296
-        width: 238
-        height: 1302
+        x: 1009
+        y: 1310
+        width: 237
+        height: 1288
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -174,12 +180,12 @@ TextureImporter:
       name: Idle sheet_2
       rect:
         serializedVersion: 2
-        x: 1569
+        x: 1570
         y: 1300
-        width: 242
+        width: 241
         height: 1323
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -193,37 +199,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Idle sheet_3
-      rect:
-        serializedVersion: 2
-        x: 1810
-        y: 1346
-        width: 7
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 6a56c23200c63d810800000000000000
-      internalID: 1788892224842130854
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: Idle sheet_4
       rect:
         serializedVersion: 2
         x: 2132
-        y: 1298
+        y: 1313
         width: 287
-        height: 1320
+        height: 1305
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -240,7 +224,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: fa36ddc9d45e1405790500907bd79428
     internalID: 0
     vertices: []
     indices: 
@@ -248,13 +232,19 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":1,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+      - key: SpriteEditor.SliceOnImport
+        value: False
     nameFileIdTable:
       Idle sheet_0: -8158682532154282519
       Idle sheet_1: -5859201010940014923
       Idle sheet_2: 1413146006330094624
       Idle sheet_3: 1788892224842130854
       Idle sheet_4: -293262399642519682
+      Idle sheet_5: -6024757907367512372
+      Idle sheet_6: 197648394
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
